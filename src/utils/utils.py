@@ -12,10 +12,10 @@ class Utils:
         }
         return headers
 
-    def common_header_put_patch_delete_basic_auth(self, besic_auth_value):
+    def common_header_put_patch_delete_basic_auth(self, basic_auth_value):
         headers = {
             "Content-Type": "application/json",
-            "Authorization": "Basic" + str(besic_auth_value)
+            "Authorization": "Basic str(basic_auth_value)"
         }
         return headers
 
@@ -28,8 +28,9 @@ class Utils:
 
     def common_header_put_patch_delete_cookie_auth(self, token):
         headers = {
-            "Content-Type": "application/json",
-            "Cookie": "token=" + str(token)
+         "Content-Type" : "application/json",
+         "Accept": "application/json",
+         "Cookie" : "token=" + str(token)
         }
         return headers
 

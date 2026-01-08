@@ -31,6 +31,12 @@ def update_booking_put_request(url, headers, payload, in_json):
         return put_response.json()
     return put_response
 
+# def update_booking_put_request(url, headers, payload, auth):
+#     put_response = requests.put(url=url, headers=headers, data=json.dumps(payload), auth=auth)
+#     # if in_json is True:
+#     #     return put_response.json()
+#     return put_response
+
 def update_booking_patch_request(url, headers, payload, in_json):
     patch_response = requests.patch(url=url, headers=headers, data=json.dumps(payload))
     if in_json is True:

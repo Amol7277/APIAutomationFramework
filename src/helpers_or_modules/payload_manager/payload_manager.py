@@ -23,7 +23,7 @@ def put_payload():
     payload = {
         "firstname": "Amol",
         "lastname": "Brown",
-        "totalprice": 111,
+        "totalprice": 120,
         "depositpaid": True,
         "bookingdates": {
             "checkin": "2018-01-01",
